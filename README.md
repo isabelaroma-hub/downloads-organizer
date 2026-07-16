@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Isabela Roma 👋
 
-<!--
-**isabelaroma-hub/isabelaroma-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Production Engineering student at the University of São Paulo (USP).
 
-Here are some ideas to get you started:
+I'm interested in building technology that helps people and organizations make better decisions through data, software, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm developing practical projects while strengthening my foundations in software engineering, Python and AI.
+
+---
+
+## 🌱 Currently
+
+- Building practical software projects
+- Learning Artificial Intelligence and Machine Learning
+- Exploring data analysis and optimization
+- Developing software engineering best practices
+
+---
+
+## 🎯 Interests
+
+- Artificial Intelligence
+- Data Analysis
+- Operations Strategy
+- Logistics
+- Optimization & Operations Research
+
+---
+
+## 🛠️ Technologies
+
+Currently working with:
+
+- Python
+- Git & GitHub
+- Linux
+- Visual Studio Code
+
+Always learning something new.
+
+---
+
+## 📂 Projects
+
+My repositories focus on solving real-world problems through software and data.
+
+More projects coming soon.
+
+---
+
+## 📫 Contact
+
+- LinkedIn: in/isabelaroma23
+- Email: isabelaroma23@gmail.com

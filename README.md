@@ -1,54 +1,81 @@
-# Hi, I'm Isabela Roma 👋
+# Downloads Organizer
 
-🎓 Production Engineering student at the University of São Paulo (USP).
+A Python application that automatically organizes files into folders based on their file extensions.
 
-I'm interested in building technology that helps people and organizations make better decisions through data, software, and Artificial Intelligence.
+## Features
 
-Currently, I'm developing practical projects while strengthening my foundations in software engineering, Python and AI.
+- Organizes files by category
+- Creates folders automatically
+- Supports unknown file types (`Others`)
+- Handles files without extensions
+- Prevents overwriting existing files
+- Validates user input
+- Includes automated tests with pytest
 
----
+## Supported Categories
 
-## 🌱 Currently
+| Category | Examples |
+|----------|----------|
+| Images | .jpg, .jpeg, .png, .gif |
+| Documents | .pdf, .docx, .txt |
+| Videos | .mp4, .avi, .mov |
+| Archives | .zip, .rar |
+| Audio | .mp3, .wav |
+| Spreadsheets | .xlsx, .csv |
+| Presentations | .pptx |
+| Others | Any unsupported extension |
 
-- Building practical software projects
-- Learning Artificial Intelligence and Machine Learning
-- Exploring data analysis and optimization
-- Developing software engineering best practices
+## Technologies
 
----
+- Python 3
+- pathlib
+- shutil
+- pytest
+- Git
+- GitHub
 
-## 🎯 Interests
+## Project Structure
 
-- Artificial Intelligence
-- Data Analysis
-- Operations Strategy
-- Logistics
-- Optimization & Operations Research
+```text
+downloads-organizer/
+├── src/
+├── tests/
+├── test_downloads/
+├── main.py
+├── requirements.txt
+└── README.md
+```
 
----
+## How to Run
 
-## 🛠️ Technologies
+Clone the repository:
 
-Currently working with:
+```bash
+git clone <repository-url>
+```
 
-- Python
-- Git & GitHub
-- Linux
-- Visual Studio Code
+Install the dependencies:
 
-Always learning something new.
+```bash
+python -m pip install -r requirements.txt
+```
 
----
+Run the application:
 
-## 📂 Projects
+```bash
+python main.py
+```
 
-My repositories focus on solving real-world problems through software and data.
+## Run Tests
 
-More projects coming soon.
+```bash
+python -m pytest
+```
 
----
+## Future Improvements
 
-## 📫 Contact
-
-- LinkedIn: in/isabelaroma23
-- Email: isabelaroma23@gmail.com
+- Graphical interface
+- Configuration file for custom categories
+- Logging
+- Recursive folder organization
+- Duplicate file renaming

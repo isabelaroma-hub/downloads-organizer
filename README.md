@@ -33,6 +33,7 @@ A Python application that automatically organizes files into folders based on th
 - pytest
 - Git
 - GitHub
+- tkinter
 
 ## Project Structure
 
@@ -79,3 +80,35 @@ python -m pytest
 - Logging
 - Recursive folder organization
 - Duplicate file renaming
+
+## How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/isabelaroma-hub/downloads-organizer.git
+```
+
+2. Enter the project directory
+
+```bash
+cd downloads-organizer
+```
+
+3. Create a virtual environment
+
+```bash
+python3 -m venv .venv
+```
+
+4. Activate the virtual environment
+
+```bash
+source .venv/bin/activate
+```
+
+5. Run the application
+
+```bash
+python3 main.py
+``` 

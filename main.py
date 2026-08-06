@@ -23,7 +23,19 @@ def main():
 
         print("O caminho informado não é uma pasta válida.")
 
-    files = [file for file in downloads_folder.iterdir() if file.is_file()]
+    ignored_files = {
+    "main.py",
+    "README.md",
+    "requirements.txt",
+    ".gitignore",
+    "select_folder.py",
+}
+
+files = [
+    file
+    for file in downloads_folder.iterdir()
+    if file.is_file() and file.name not in ignored_files
+]
 
     print("\nArquivos encontrados:")
     for file in files:
